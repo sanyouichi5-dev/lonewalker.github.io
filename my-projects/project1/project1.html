@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Pictures</title>
+<style>
+    body {
+        background: #010115;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+        gap: 20px;
+    }
+
+    .animated-pic {
+        width: 66vw;
+        height: 66vh;
+        border-radius: 15px;
+        object-fit: cover;
+        position: relative;
+        animation: moveBackForth 2s ease-in-out infinite alternate;
+    }
+
+    .animated-pic:nth-child(2) {
+        animation-direction: alternate-reverse;
+    }
+
+    .animated-pic:nth-child(3) {
+        animation-direction: alternate;
+        animation-duration: 3s;
+    }
+
+    @keyframes moveBackForth {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(300px); }
+    }
+</style>
+</head>
+<body>
+
+<img src="nezuko.png" alt="Pic 1" class="animated-pic">
+<img src="zenitsu.png" alt="Pic 2" class="animated-pic">
+<img src="tanjiro.png" alt="Pic 3" class="animated-pic">
+
+</body>
+</html>
